@@ -5,7 +5,7 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 
 # 算法题库
 
-> 共 142 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
+> 共 143 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
 
 | 题目 | 难度 | 链接 |
 |------|------|------|
@@ -151,3 +151,4 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 | 超级丑数（Super Ugly Number） | Medium | [super-ugly-number](./super-ugly-number.md) |
 | 最大岛屿面积（Maximum Area of Island） | Medium | [max-area-of-island](./max-area-of-island.md) |
 | 整数拆分（Integer Break） | Medium | [integer-break](./integer-break.md) |
+| 四数之和（4Sum） | Medium | [4sum](./4sum.md) |
