@@ -5,7 +5,7 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 
 # 算法题库
 
-> 共 145 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
+> 共 147 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
 
 | 题目 | 难度 | 链接 |
 |------|------|------|
@@ -64,6 +64,7 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 | 两数之和（Two Sum） | Easy | [two-sum](./two-sum.md) |
 | 买卖股票的最佳时机（Best Time to Buy and Sell Stock） | Easy | [best-time-to-buy-and-sell-stock](./best-time-to-buy-and-sell-stock.md) |
 | 多数元素（Majority Element） | Easy | [majority-element](./majority-element.md) |
+| 多数元素 II（Majority Element II） | Medium | [majority-element-ii](./majority-element-ii.md) |
 | 解码方法（Decode Ways） | Medium | [decode-ways](./decode-ways.md) |
 | 罗马数字转整数（Roman to Integer） | Easy | [roman-to-integer](./roman-to-integer.md) |
 | 两数相加（Add Two Numbers） | Medium | [add-two-numbers](./add-two-numbers.md) |
@@ -154,3 +155,4 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 | 四数之和（4Sum） | Medium | [4sum](./4sum.md) |
 | 最短无序连续子数组（Shortest Unsorted Continuous Subarray） | Medium | [shortest-unsorted-continuous-subarray](./shortest-unsorted-continuous-subarray.md) |
 | 比特位计数（Counting Bits） | Easy | [counting-bits](./counting-bits.md) |
+| 划分字母区间（Partition Labels） | Medium | [partition-labels](./partition-labels.md) |
