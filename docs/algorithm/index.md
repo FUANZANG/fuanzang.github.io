@@ -5,7 +5,7 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 
 # 算法题库
 
-> 共 147 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
+> 共 150 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
 
 | 题目 | 难度 | 链接 |
 |------|------|------|
@@ -156,3 +156,6 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 | 最短无序连续子数组（Shortest Unsorted Continuous Subarray） | Medium | [shortest-unsorted-continuous-subarray](./shortest-unsorted-continuous-subarray.md) |
 | 比特位计数（Counting Bits） | Easy | [counting-bits](./counting-bits.md) |
 | 划分字母区间（Partition Labels） | Medium | [partition-labels](./partition-labels.md) |
+| 找到所有数组中消失的数字（Find All Numbers Disappeared in an Array） | Medium | [find-all-numbers-disappeared-in-an-array](./find-all-numbers-disappeared-in-an-array.md) |
+| 无重叠区间（Non-overlapping Intervals） | Medium | [non-overlapping-intervals](./non-overlapping-intervals.md) |
+| H 指数（H Index） | Medium | [h-index](./h-index.md) |
