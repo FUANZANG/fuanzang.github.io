@@ -5,7 +5,7 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 
 # 算法题库
 
-> 共 153 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
+> 共 154 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
 
 | 题目 | 难度 | 链接 |
 |------|------|------|
@@ -162,3 +162,4 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 | 数独求解器（Sudoku Solver） | Hard | [sudoku-solver](./sudoku-solver.md) |
 | 二叉树的层序遍历（Binary Tree Level Order Traversal） | Medium | [binary-tree-level-order-traversal](./binary-tree-level-order-traversal.md) |
 | 反转链表 II（Reverse Linked List II） | Medium | [reverse-linked-list-ii](./reverse-linked-list-ii.md) |
+| 环形子数组的最大和（Maximum Sum Circular Subarray） | Medium | [maximum-sum-circular-subarray](./maximum-sum-circular-subarray.md) |
