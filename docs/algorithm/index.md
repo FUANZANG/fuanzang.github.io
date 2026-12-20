@@ -5,7 +5,7 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 
 # 算法题库
 
-> 共 158 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
+> 共 159 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
 
 | 题目 | 难度 | 链接 |
 |------|------|------|
@@ -167,3 +167,4 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 | 删除最外层的括号（Remove Outermost Parentheses） | Easy | [remove-outermost-parentheses](./remove-outermost-parentheses.md) |
 | Z 字形变换（Zigzag Conversion） | Medium | [zigzag-converter](./zigzag-converter.md) |
 | 计算右侧小于当前元素的个数（Count of Smaller Numbers After Self） | Hard | [count-of-smaller-numbers-after-self](./count-of-smaller-numbers-after-self.md) |
+| 路径总和 III（Path Sum III） | Medium | [path-sum-iii](./path-sum-iii.md) |
