@@ -5,7 +5,7 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 
 # 算法题库
 
-> 共 161 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
+> 共 162 题（按 LeetCode 题组织，已去重合并）。结构先看 [数据结构与算法识字](./fundamentals.md)，再按题练习。
 
 | 题目 | 难度 | 链接 |
 |------|------|------|
@@ -170,3 +170,4 @@ description: 每日 JavaScript 算法题练习，含题目、思路与解法
 | 路径总和 III（Path Sum III） | Medium | [path-sum-iii](./path-sum-iii.md) |
 | 不同路径 II（Unique Paths II） | Medium | [unique-paths-ii](./unique-paths-ii.md) |
 | 会议室 II（Meeting Rooms II） | Medium | [meeting-rooms-ii](./meeting-rooms-ii.md) |
+| 子集 II（Subsets II） | Medium | [subsets-ii](./subsets-ii.md) |
